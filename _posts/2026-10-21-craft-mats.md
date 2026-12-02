@@ -1,5 +1,5 @@
 ---
-title: "Craft mats turn the dining table into a craft table"
+title: "Table craft mats turn our dining table into a craft table"
 description: "Craft mats let the kids paint, glue, and build Lego on our dining table, then lift away in one piece so the wood stays clean and the table is ready for dinner."
 date: 2026-10-21
 image: /assets/images/posts/craft-mats.webp

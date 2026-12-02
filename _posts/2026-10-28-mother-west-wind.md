@@ -1,5 +1,5 @@
 ---
-title: "Mother West Wind stories that actually end bedtime"
+title: "Old Mother West Wind books that actually end bedtime"
 description: "We found Old Mother West Wind at the cul-de-sac lending library, and the kids still ask for more while falling asleep like clockwork at home and in hotel rooms."
 date: 2026-10-28
 image: /assets/images/posts/mother-west-wind.webp
