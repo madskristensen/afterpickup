@@ -1,20 +1,23 @@
 ---
+layout: none
 permalink: /llms.txt
 sitemap: false
 ---
 # {{ site.title }}
 
-> {{ site.description | strip }}
+{% assign home = site.pages | where: "path", "index.html" | first -%}
+> {{ home.description | default: site.description | strip }}
 
-We are {{ site.author.name }}. We write the routines we have actually used at home.
+We are {{ site.author.name }}. We write the small family systems we have actually used at home.
+
+## Pages
+
+- [About]({{ site.url }}/about/): Who we are and how we test the routines on After Pickup.
+- [Guides]({{ site.url }}/guides/): Interactive guides for daylight after school, outdoor play hours, and free time after school.
+- [Things we use]({{ site.url }}/things-we-use/): The everyday things from our house that we keep buying again.
 
 ## Posts
 
 {% for post in site.posts -%}
-- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description }}
+- [{{ post.title }}]({{ post.url | absolute_url }})
 {% endfor %}
-## Also
-
-- [About]({{ site.url }}/about/): How we test and write the routines on After Pickup.
-- [Feed]({{ site.url }}/feed.xml): New posts as they go live.
-- [Sitemap]({{ site.url }}/sitemap.xml): Every public page.

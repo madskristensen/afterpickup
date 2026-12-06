@@ -3,7 +3,7 @@ title: "Our shared grocery list lives in iPhone Reminders"
 description: "A shared grocery list in the iPhone Reminders app keeps both our phones in sync, with store lists for Trader Joe's and Costco and Siri on the watch."
 date: 2026-11-23
 image: /assets/images/posts/shared-grocery-list.webp
-image_alt: A smartphone on a kitchen counter showing our shared Costco list in the iPhone Reminders app, with paper towels, tortilla soup, Italian soup, butter, and Greek yogurt.
+image_alt: A smartphone on a kitchen counter showing our shared Costco list in the Reminders app.
 image_caption: Our shared Costco list in Reminders, screenshot from our phone.
 tags: [kitchen, home]
 draft: false
