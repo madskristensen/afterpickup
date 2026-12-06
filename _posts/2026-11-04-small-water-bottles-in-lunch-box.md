@@ -3,7 +3,7 @@ title: "A small water bottle for the lunch box that actually comes home"
 description: "We pack a small water bottle for the lunch box, so the kids have water with lunch and the bottle rides home inside the box instead of getting left at school."
 date: 2026-11-04
 image: /assets/images/posts/small-water-bottles-in-lunch-box.webp
-image_alt: Open black insulated lunch bag seen from above, packed with a small clear rectangular water bottle with a gray cap and loop, a meat stick, a sage-green insulated food jar, and a snack pouch, mesh lid open to the left
+image_alt: Open black lunch bag packed with a small water bottle, a meat stick, a food jar, and a snack pouch.
 image_caption: Small water bottles in the lunch boxes, photo from our house.
 tags: [kids]
 draft: false

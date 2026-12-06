@@ -3,7 +3,7 @@ title: "Can you roast marshmallows on a propane fire pit? Yes, we do"
 description: "Yes, you can roast marshmallows on a propane fire pit. Ours gets family s'mores going a few minutes after dinner and turns off when we are done for the night."
 date: 2026-11-09
 image: /assets/images/posts/propane-firepit-for-smores.webp
-image_alt: Family in blue patio chairs around a small propane firepit, with graham crackers and chocolate on a plate and roasting sticks holding marshmallows
+image_alt: Family in blue patio chairs around a small propane firepit, with s'mores supplies and roasting marshmallows.
 image_caption: S'mores around the propane firepit, photo from our house.
 tags: [kids, home]
 guide: /daylight-after-school/

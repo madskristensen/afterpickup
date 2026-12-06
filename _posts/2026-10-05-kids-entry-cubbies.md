@@ -3,7 +3,7 @@ title: "Kids entryway cubbies for backpacks, coats, and shoes"
 description: "Built-in cubbies by the entry give coats, shoes, and backpacks a clear home so the kids can put things away after school without us chasing every pile."
 date: 2026-10-05
 image: /assets/images/posts/kids-entry-cubbies.webp
-image_alt: Open built-in entry cubby with coats on hooks, a hanging door organizer for gloves, and a shoe drawer pulled out under the bench
+image_alt: Open built-in entry cubby with coats on hooks, a hanging organizer for gloves, and a shoe drawer under the bench.
 image_caption: One of the kids' cubbies just inside our front door, photo from our house.
 tags: [kids, home]
 draft: false

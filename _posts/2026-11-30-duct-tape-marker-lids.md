@@ -3,7 +3,7 @@ title: "Duct tape the marker lids together for restaurants and planes"
 description: "We duct tape the lids of washable markers into one bundle, so at restaurants and on planes the kids pull out a color, the lid stays put, and nothing rolls away."
 date: 2026-11-30
 image: /assets/images/posts/duct-tape-marker-lids.webp
-image_alt: A child colors a cartoon cow with a pink marker at a restaurant table, next to a row of washable markers whose lids are duct-taped together in one bundle.
+image_alt: A child colors at a restaurant table next to washable markers whose lids are duct-taped together.
 image_caption: Our duct-taped markers at a restaurant, photo from our table.
 tags: [kids, travel]
 clusters: [travel]
