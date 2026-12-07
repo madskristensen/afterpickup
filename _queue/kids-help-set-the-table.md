@@ -3,8 +3,8 @@ title: "The kids help set the table, starting at age four"
 description: "We put plates, utensils, and sauces on the counter, and the kids help set the table from four on, first clearing it and later carrying warm dishes too."
 date:
 image: /assets/images/posts/kids-help-set-the-table.webp
-image_alt: White plate on a light wooden table next to a folded black cloth napkin with a fork and a serrated knife on top
-image_caption: A place setting at our table, photo from our house.
+image_alt: White plate beside a folded black cloth napkin with a fork and serrated knife, more place settings blurred in warm light
+image_caption: Plates and cloth napkins set out for dinner.
 tags: [kids, kitchen]
 clusters: [kids-independence]
 ---
