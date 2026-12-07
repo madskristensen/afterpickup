@@ -1,5 +1,5 @@
 ---
-title: "The kids help set the table, starting at four"
+title: "The kids help set the table, starting at age four"
 description: "We put plates, utensils, and sauces on the counter, and the kids help set the table from four on, first clearing it and later carrying warm dishes too."
 date:
 image: /assets/images/posts/kids-help-set-the-table.webp
@@ -9,7 +9,7 @@ tags: [kids, kitchen]
 clusters: [kids-independence]
 ---
 
-There are often [art projects](/craft-mats/) on the table, or other things left there, and when the kids help set the table they start by getting those out of the way so it's ready for dinner. They've been doing that since they were four.
+There are often [art projects](/craft-mats/) on the table, or other things left there, and when the kids help set the table they start by getting those out of the way so it's ready for dinner. They've been doing that since they were four years old.
 
 We set the plates, the utensils, and the sauces from the fridge, like ketchup, out on the kitchen counter, and the kids come pick them up and put them on the table. They get the [cloth napkins](/black-bar-towels/) from the drawer too, and they already know how those go, with the knife and fork on top of the napkin next to each plate.
 
