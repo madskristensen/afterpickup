@@ -13,7 +13,7 @@ When Mads heads out to the store, he says the same thing on his way out the door
 
 We keep one list called Groceries for the regular store runs and for Instacart orders. We also have separate lists for Trader Joe's and Costco, because there are things we can only get at those stores, and it helps to have them collecting in one place until the day we actually go there.
 
-We also keep a Vacation list for when we are staying at a vacation rental or hotel. On those trips we often like to pick up ice and some to-go travel cups for by the pool, and those are easy things to forget, especially while we are finding our way around a new grocery store with three kids in tow and because they are never on our normal shopping list.
+We also keep a Vacation list for when we are staying at a vacation rental or hotel. On those trips we often like to pick up ice and some [to-go travel cups](/disposable-cups-for-iced-coffee/) for by the pool, and those are easy things to forget, especially while we are finding our way around a new grocery store with three kids in tow and because they are never on our normal shopping list.
 
 Setting it up is simple. One of us creates the list in Reminders and shares it with the other, and from then on we both work off the same list. Every item either of us adds or deletes updates on the other phone almost instantly, so the list is always up to date and nobody is shopping from an old version of it. The only wrinkle is the odd store where our phones do not get reception, which is rare but does happen, so when Caitlin is headed to that store she takes a couple of screenshots of the list before she goes in, and that solves it.
 
