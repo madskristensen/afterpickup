@@ -17,4 +17,4 @@ Once they reach first or second grade, they walk to school and leave school on t
 
 We feel very lucky to live within walking distance of school. The walk home gives the kids a good stretch of time to clear their heads after the school day, and walking on their own helps them build real autonomy. We have been able to make walking an everyday habit rather than giving in to the temptation to drive on cold, windy, rainy, or running-late days, so it's never a question in our house. We just walk.
 
-In the darker months, when it's dark on the way home, we make sure they have [little stick-on reflective patches](https://www.amazon.com/dp/B0CXK93JW5/ref=nosim?tag=afterpickup-20){:rel="sponsored nofollow noopener" target="_blank"} on their jackets and raincoats.
+In the darker months, when it's dark on the way home, we make sure they have [little stick-on reflective patches](https://www.amazon.com/dp/B0CXK93JW5/ref=nosim?tag=afterpickup-20){:rel="sponsored nofollow noopener" target="_blank"} on their jackets and raincoats, and we also remind them to use the crosswalk lights and make eye contact with drivers before crossing the street.
