@@ -3,7 +3,7 @@ title: "Kids entryway cubbies for backpacks, coats, and shoes"
 description: "Built-in cubbies by the entry give coats, shoes, and backpacks a clear home so the kids can put things away after school without us chasing every pile."
 date: 2026-10-05
 image: /assets/images/posts/kids-entry-cubbies.webp
-image_alt: Open built-in entry cubby with coats on hooks, a hanging door organizer for gloves, and a shoe drawer pulled out under the bench
+image_alt: Open built-in entry cubby with coats on hooks, a hanging organizer for gloves, and a shoe drawer under the bench.
 image_caption: One of the kids' cubbies just inside our front door, photo from our house.
 tags: [kids, home]
 draft: false
@@ -11,7 +11,7 @@ draft: false
 
 When we remodeled the house, we built a cubby for each of the kids right inside the front door. It is the first stop after school, the place where coats, shoes, gloves, hats, umbrellas, and backpacks live so they are not scattered across the floor by dinner.
 
-Each cubby has hooks for coats, a spot for the backpack, and a drawer under the bench for shoes (with a small bin of spare socks tucked in for the youngest). The inside of the door holds a [pocket organizer](/things-we-use/#shoe-organizer) for the smaller stuff that used to wander, gloves and the rest of the cold-weather odds and ends. Everything that comes through the door with them has a shelf, a hook, or a drawer that belongs to that kid.
+Each cubby has hooks for coats, a spot for the backpack, and a drawer under the bench for [shoes](/elastic-shoelaces/) (with a small bin of spare socks tucked in for the youngest). The inside of the door holds a [pocket organizer](/things-we-use/#shoe-organizer) for the smaller stuff that used to wander, gloves and the rest of the cold-weather odds and ends. Everything that comes through the door with them has a shelf, a hook, or a drawer that belongs to that kid.
 
 The after-pickup habit is pretty simple once you say it out loud. They empty their [lunch boxes](/small-water-bottles-in-lunch-box/) and pull out any school work that needs to come inside, then the backpack goes into the cubby, the shoes go in the drawer, and the coat goes on a hook. We wanted them to own that sequence so the entry stayed clear without one of us standing there as a second coat rack.
 

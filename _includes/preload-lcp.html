@@ -1,0 +1,25 @@
+{%- comment -%}
+  Preload the above-the-fold LCP image so it can start before the body
+  <picture>. Keep srcset and sizes in lockstep with responsive-img.html.
+
+  Params:
+    src    required, e.g. /assets/images/posts/foo.webp
+    sizes  optional, defaults to the article measure
+{%- endcomment -%}
+{%- if include.src -%}
+{%- assign img_stem = include.src | split: "/" | last | split: "." | first -%}
+{%- assign img_base = include.src | split: img_stem | first -%}
+{%- assign entry = site.data.image_variants[img_stem] -%}
+{%- assign variants = entry.widths -%}
+{%- assign img_sizes = include.sizes | default: "(min-width: 40rem) 40rem, 100vw" -%}
+{%- if variants and entry.avif -%}
+{%- capture avifset -%}
+{%- for w in variants -%}
+{{ img_base | relative_url }}{{ img_stem }}-{{ w }}.avif {{ w }}w{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+{%- endcapture -%}
+<link rel="preload" as="image" type="image/avif" imagesrcset="{{ avifset | strip_newlines | strip }}" imagesizes="{{ img_sizes }}" fetchpriority="high">
+{%- else -%}
+<link rel="preload" as="image" href="{{ include.src | relative_url }}" fetchpriority="high">
+{%- endif -%}
+{%- endif -%}

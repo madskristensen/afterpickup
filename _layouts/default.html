@@ -14,9 +14,32 @@
     <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
     <link rel="manifest" href="{{ '/manifest.webmanifest' | relative_url }}">
     {%- include seo.html -%}
+    {%- comment -%}
+      Preload the LCP image: the first homepage card, or the visible hero
+      on a post or About page. Sizes match the card or hero markup.
+    {%- endcomment %}
+    {%- assign lcp_src = nil -%}
+    {%- assign lcp_sizes = nil -%}
+    {%- if paginator -%}
+    {%- assign lcp_page = paginator.page | default: 1 -%}
+    {%- if lcp_page == 1 and site.posts.first.image -%}
+    {%- assign lcp_src = site.posts.first.image -%}
+    {%- assign lcp_sizes = "(min-width: 62.5rem) 60rem, 100vw" -%}
+    {%- elsif paginator.posts.first.image -%}
+    {%- assign lcp_src = paginator.posts.first.image -%}
+    {%- assign lcp_sizes = "(min-width: 62.5rem) 29rem, (min-width: 40rem) calc((100vw - 4.5rem) / 2), 100vw" -%}
+    {%- endif -%}
+    {%- elsif page.image and page.image contains "/assets/images/posts/" -%}
+    {%- assign lcp_src = page.image -%}
+    {%- assign lcp_sizes = "(min-width: 62.5rem) 60rem, 100vw" -%}
+    {%- endif -%}
+    {%- if lcp_src -%}
+    {%- include preload-lcp.html src=lcp_src sizes=lcp_sizes -%}
+    {%- endif -%}
     <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
     {%- feed_meta -%}
     <link rel="alternate" type="application/rss+xml" title="After Pickup newsletter" href="https://buttondown.com/after-pickup/rss">
+    <link rel="alternate" type="text/plain" title="LLM information" href="{{ '/llms.txt' | absolute_url }}">
 </head>
   <body>
     <a class="skip-link" href="#content">Skip to content</a>
@@ -33,7 +56,7 @@
       {%- endif %}
     </header>
 
-    <main id="content" tabindex="-1">
+    <main id="content" tabindex="-1" aria-label="Main content">
       {{ content }}
     </main>
 
@@ -54,7 +77,11 @@
         <a href="{{ '/things-we-use/' | relative_url }}">Things we use</a>
         <a href="{{ '/guides/' | relative_url }}">Guides</a>
         <a href="{{ '/feed.xml' | relative_url }}">Feed</a>
+        <a href="{{ '/privacy/' | relative_url }}">Privacy</a>
       </nav>
+      <p class="footer-topics">Topics:
+        {%- for hub in site.data.clusters %} <a href="{{ hub.url | relative_url }}">{{ hub.name }}</a>{% unless forloop.last %},{% endunless %}{% endfor %}
+      </p>
       <p class="footer-family">More from our family: <a href="https://eastsidecalendar.com/">Eastside Family Calendar</a>, <a href="https://mathtable.fun/">Kids Learning Hub</a> and <a href="https://gamethetime.fun/">Game The Time</a>.</p>
       <p>&copy; {{ site.time | date: "%Y" }} {{ site.title }}</p>
     </footer>
