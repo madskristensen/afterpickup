@@ -1,5 +1,5 @@
 ---
-title: "It's time to brush teeth"
+title: "Smart speaker reminders to brush teeth and put on shoes"
 description: "Our smart speaker announces time to brush teeth at 8:52 and shoes at 8:58 every school day, so we stop nagging from the hallway and mornings feel calmer."
 date: 2026-09-21
 image: /assets/images/posts/its-time-to-brush-teeth.webp

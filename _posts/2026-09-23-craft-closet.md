@@ -1,5 +1,5 @@
 ---
-title: "We named it the craft closet"
+title: "Kids' craft closet: a door organizer for craft supplies"
 description: "A hanging organizer and stacked drawers on a closet door gather the glue, markers, and little bits so the kids can start making after pickup without waiting on us."
 date: 2026-09-23
 image: /assets/images/posts/craft-closet.webp
