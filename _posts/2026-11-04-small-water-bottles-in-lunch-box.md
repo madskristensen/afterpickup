@@ -1,6 +1,6 @@
 ---
-title: "A small water bottle for the lunch box that actually comes home"
-description: "We pack a small water bottle for the lunch box, so the kids have water with lunch and the bottle rides home inside the box instead of getting left at school."
+title: "Small water bottles that fit in the lunch box"
+description: "We pack a small water bottle inside each lunch box, so the kids have water with lunch and the bottle comes home with the box instead of getting left at school."
 date: 2026-11-04
 image: /assets/images/posts/small-water-bottles-in-lunch-box.webp
 image_alt: Open black lunch bag packed with a small water bottle, a meat stick, a food jar, and a snack pouch.
