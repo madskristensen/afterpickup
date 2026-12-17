@@ -2,3 +2,7 @@
   id: caitlin
 - name: Mads
   id: mads
+  same_as:
+    - https://github.com/madskristensen
+    - https://www.linkedin.com/in/madskvistkristensen/
+    - https://x.com/madskristensen
