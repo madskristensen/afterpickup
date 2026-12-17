@@ -108,7 +108,8 @@
       "@type": "Person",
       "@id": {{ author_url | append: '#' | append: author.id | jsonify }},
       "name": {{ author.name | jsonify }},
-      "url": {{ author_url | jsonify }}
+      "url": {{ author_url | jsonify }}{% if author.same_as %},
+      "sameAs": {{ author.same_as | jsonify }}{% endif %}
     }{% unless forloop.last %},{% endunless %}
     {%- endfor %}
   ],
