@@ -9,7 +9,7 @@ tags: [kids, home]
 clusters: [school-and-morning, kids-independence]
 ---
 
-In winter, when the days are short and it's so dark outside, we put reflective stickers on the kids' jackets, their backpacks, and their bicycle helmets. The kids are going to be outside while it's dark, and not everywhere is well lit at night, including our little street where we live, so the stickers help make sure the cars coming by can see them.
+In winter, when the days are short and it's so dark outside, we put reflective stickers on the kids' jackets, their backpacks, and their bicycle helmets. This time of year it's almost dark when the kids get out of school, and our guide to [how much daylight is left after school](/daylight-after-school/) shows just how little light there is left in the afternoon. The kids are going to be outside while it's dark, and not everywhere is well lit at night, including our little street where we live, so the stickers help make sure the cars coming by can see them.
 
 The nice thing about reflective stickers is how quickly they do their job. As soon as the light from a car's headlights hits them, they light up a lot, and a kid who might otherwise blend into the dark evening is suddenly easy to spot. It's a small thing to add to the gear they already wear and carry, and it makes a real difference once the sun goes down early.
 
