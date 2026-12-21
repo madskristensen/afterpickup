@@ -260,6 +260,14 @@ propane-firepit-for-smores:
     - 1600
   avif: true
   source_hash: d6786655eaf96746788cff8eaaffb8342153d5df11cf036dd95efeb7f926ccc4
+reflective-stickers-for-kids:
+  widths:
+    - 640
+    - 960
+    - 1280
+    - 1600
+  avif: true
+  source_hash: a6bca984da320602a8a38d75bd5a942c56dde6e03ca581010e7275488056ee25
 shared-grocery-list:
   widths:
     - 640
