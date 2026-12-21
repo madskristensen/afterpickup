@@ -1,7 +1,7 @@
 ---
 title: "Ground beef dinner bowls everyone builds their own way"
 description: "We brown taco-seasoned ground beef, cook a few quick sides too, and set it all on the table so everyone fills a bowl with just the parts they like best."
-date:
+date: 2026-12-21
 image: /assets/images/posts/ground-beef-dinner-bowls.webp
 image_alt: Two white bowls of taco-seasoned ground beef, white rice, yellow scrambled eggs, sauteed mushrooms, and halved cherry tomatoes on a grey counter, each with chopsticks resting in it.
 image_caption: Two ground beef dinner bowls with rice, scrambled eggs, mushrooms, and tomatoes, from our kitchen.
@@ -9,6 +9,7 @@ tags: [kitchen]
 clusters: [household]
 guide: /after-school-time/
 guide_text: "Dinner like this fits easily into [the time between pickup and bedtime]."
+draft: false
 ---
 
 Ground beef dinner bowls are what we make when we want dinner on the table fast and still want everyone to actually eat it. We brown ground beef in a skillet with a good shake of taco seasoning for flavor, and if the beef is still frozen when we get home, we [thaw it in tap water](/thaw-ground-beef/) first and carry on from there.
