@@ -9,7 +9,7 @@ tags: [kids, kitchen]
 clusters: [school-and-morning]
 ---
 
-We pack hot thermos school lunches for the boys in small insulated metal food thermoses, and whatever goes in them, pasta or rice or something else, stays warm all day. They are a really good size for a school lunch, and the boys' hands have been strong enough to open them on their own from a young age, so they can get to their lunch without needing any help.
+We pack hot thermos school lunches for the boys in [small insulated metal food thermoses](/things-we-use/#insulated-food-thermos), and whatever goes in them, pasta or rice or something else, stays warm all day. They are a really good size for a school lunch, and the boys' hands have been strong enough to open them on their own from a young age, so they can get to their lunch without needing any help.
 
 The pasta we use is the smaller kinds, not spaghetti, like penne, rotini, or spirali. We cook it the night before, toss it with butter, and put it in the fridge, where it lasts for several days, so one pot covers lunch for a good part of the week. In the morning we portion it out, microwave it for a little bit, and pack it into the thermoses.
 
