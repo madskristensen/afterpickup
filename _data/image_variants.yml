@@ -132,6 +132,14 @@ ground-beef-dinner-bowls:
     - 1600
   avif: true
   source_hash: 38f7981974017fec2448a581453ff46514d9687674e2edbf0fc5fe43d4c9e5d2
+hot-thermos-school-lunches:
+  widths:
+    - 640
+    - 960
+    - 1280
+    - 1600
+  avif: true
+  source_hash: 05154cb8563a1a2f7d89f05c25ac2323edf0070392256103fbe1bd05e05c4853
 indoor-soccer-ball:
   widths:
     - 640
