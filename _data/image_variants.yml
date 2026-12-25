@@ -188,6 +188,14 @@ laundry-bins:
     - 1600
   avif: true
   source_hash: 77268be5d40ada9d3add3a04853ef3e067c6f45b41b3eea1fd15401c727e61cf
+magnetic-picture-frames-on-the-fridge:
+  widths:
+    - 640
+    - 960
+    - 1280
+    - 1600
+  avif: true
+  source_hash: 2f4d590b32f6011b1ed7a36892134d70e3a2fb0ff1c68b6b66e400f4983c589d
 mother-west-wind:
   widths:
     - 640
