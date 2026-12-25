@@ -9,7 +9,7 @@ tags: [home, kids]
 clusters: [household]
 ---
 
-We leave clear Command hooks up on the walls and ceilings all year, so whenever a birthday or a holiday comes around and we need to hang decorations, the hooks are already there. They are little plastic hooks with transparent adhesive tape behind them, and they are easy to take down when we do not want them anymore. Once they are up, though, you do not really see them, so we leave them, and putting up and taking down decorations year-round is much easier.
+We leave [clear Command hooks](/things-we-use/#clear-command-hooks) up on the walls and ceilings all year, so whenever a birthday or a holiday comes around and we need to hang decorations, the hooks are already there. They are little plastic hooks with transparent adhesive tape behind them, and they are easy to take down when we do not want them anymore. Once they are up, though, you do not really see them, so we leave them, and putting up and taking down decorations year-round is much easier.
 
 When our son had a birthday, we hung his green LINCOLN banner from the clear hooks on the ceiling by the kitchen pendant lights, with the curling streamers along the same line. The hooks were already waiting, so we could just hang the banner, and taking it down afterward was just as simple.
 
