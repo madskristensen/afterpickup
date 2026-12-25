@@ -100,6 +100,14 @@ elastic-shoelaces:
     - 1600
   avif: true
   source_hash: 442227720eb46297f6d38fa7f845dbd669cf5b8bb1143d553a5cbf84f5b0d7bc
+extra-jobs-to-earn-money:
+  widths:
+    - 640
+    - 960
+    - 1280
+    - 1600
+  avif: true
+  source_hash: e1a0806dee4b246e9c050b71c9e5690b94af5e49ffca7e5e026a9bf65c7232a4
 family-after-pickup:
   widths:
     - 640
