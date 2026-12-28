@@ -1,6 +1,6 @@
 ---
 title: "How to steam eggs for soft- or hard-boiled in 6 to 10 minutes"
-description: "We steam soft-boiled eggs, and hard-boiled ones too, in just a quarter inch of water with a lid and a timer, and they come out the way we like them."
+description: "Steam eggs in a quarter inch of water with a lid: 6 minutes for soft-boiled, 9 for almost-hard, 10 for hard-boiled (add 30 seconds for large eggs)."
 date: 2026-09-09
 image: /assets/images/posts/a-quarter-inch-of-water.webp
 image_alt: Soft-boiled egg halves on platters with chives, paprika, and shrimp.

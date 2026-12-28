@@ -11,7 +11,7 @@ guide_text: "In fall we light the fire right after dinner, since [the sun sets s
 draft: false
 ---
 
-After dinner we want s'mores, and these days we roast the marshmallows on the propane firepit. The kids love them, of course, and we do too, though honestly the s'mores are mostly an excuse for family time, all of us circled up around the fire before bed. There is something magical about sitting around a fire together, and it gets us outdoors even on the cooler evenings when we might otherwise stay in.
+Yes, you can make s'mores on a propane fire pit: ours roasts the marshmallows just fine, and we can go from deciding on s'mores to roasting in a few minutes. After dinner we want s'mores, and these days we roast the marshmallows on the propane firepit. The kids love them, of course, and we do too, though honestly the s'mores are mostly an excuse for family time, all of us circled up around the fire before bed. There is something magical about sitting around a fire together, and it gets us outdoors even on the cooler evenings when we might otherwise stay in.
 
 We used to have a wood-burning firepit for that, a Solo Stove we chose because it gave off less smoke. It still gave off enough that we had to keep the sliding doors to the patio closed, or the firepit smell would get inside the house, and that was annoying. Lighting it took time, and getting it ready for s'mores took more, so we hardly ever used it.
 
