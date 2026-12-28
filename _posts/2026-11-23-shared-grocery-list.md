@@ -1,6 +1,6 @@
 ---
-title: "Our shared grocery list lives in iPhone Reminders"
-description: "A shared grocery list in the iPhone Reminders app keeps both our phones in sync, with store lists for Trader Joe's and Costco and Siri on the watch."
+title: "How to share a grocery list on iPhone with Reminders"
+description: "How we share a grocery list on iPhone: one Reminders list keeps both our phones in sync, with separate lists for Trader Joe's and Costco and Siri on the watch."
 date: 2026-11-23
 image: /assets/images/posts/shared-grocery-list.webp
 image_alt: A smartphone on a kitchen counter showing our shared Costco list in the Reminders app.
