@@ -1,12 +1,13 @@
 ---
 title: "How we cut our family's hair at home (the few tools that made it work)"
 description: "Caitlin cuts our family's hair at home on a barstool in the bathroom, with a plug-in trimmer and two pairs of scissors, then we vacuum and shower off."
-date:
+date: 2026-12-28
 image: /assets/images/posts/cutting-hair-at-home.webp
 image_alt: Plug-in corded hair trimmer, neck duster brush, black comb, thinning shears, and cutting shears laid out on a light wooden barstool
 image_caption: The tools we use to cut our family's hair at home, on the barstool we sit on, photo from our house.
 tags: [kids, home]
 clusters: [household]
+draft: false
 ---
 
 Rather than head to a hairdresser, Caitlin cuts all of our hair at home. The kids or Mads sits on a wooden barstool moved into the bathroom, and Caitlin grabs the scissors and plugs in the clippers.
