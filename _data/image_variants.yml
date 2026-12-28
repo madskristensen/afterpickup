@@ -196,6 +196,14 @@ kids-name-the-dishes-they-make:
     - 1600
   avif: true
   source_hash: bdffe665544aff28b55b7aeebf2075e678dc03f28203ac90cd6480e6b4548a01
+laminator-and-paper-trimmer:
+  widths:
+    - 640
+    - 960
+    - 1280
+    - 1600
+  avif: true
+  source_hash: 69dbe9df2f30218373e725cc8a56d7a25e3b3d1ffffa233c91e7da4f8c6e451e
 laundry-bins:
   widths:
     - 640
