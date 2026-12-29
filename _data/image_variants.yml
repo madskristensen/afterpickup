@@ -12,6 +12,14 @@ a-quarter-inch-of-water:
     - 1600
   avif: true
   source_hash: 91ed1d9d6a676f7ab716a1f41ecdbebfae286dd34b9db7f94b68ab1c374d5293
+alexa-alarm-favorite-song:
+  widths:
+    - 640
+    - 960
+    - 1280
+    - 1600
+  avif: true
+  source_hash: e1946c3a68bea1b75e9362408548956b8edffb80cb1679b0c6c84c9fca282a89
 backyard-sandbox:
   widths:
     - 640
