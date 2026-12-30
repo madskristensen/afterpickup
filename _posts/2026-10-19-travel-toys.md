@@ -1,6 +1,6 @@
 ---
 title: "Travel toys that stay fresh a few weekends a year"
-description: "We keep a small set of travel toys, like Magna-Tiles, magnetic cubes, figurines, and art supplies, that only comes out on trips, so it stays fresh for the kids."
+description: "For the car or a flight, we pack our small set of travel toys, with Magna-Tiles, magnetic cubes, little figurines, and art supplies that only come out on trips."
 date: 2026-10-19
 image: /assets/images/posts/travel-toys.webp
 image_alt: Clear travel bags packed with Magna-Tiles, Minecraft magnetic cubes, figurines, and travel art supplies on a wood surface
