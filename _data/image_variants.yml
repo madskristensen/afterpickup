@@ -60,6 +60,14 @@ cold-oven-bacon:
     - 1600
   avif: true
   source_hash: 90d9e56b79af99bc2616ab7a078e70c3da7d84ad474e2d4ec8b8cb5acb27dae6
+coming-home-from-school-routine:
+  widths:
+    - 640
+    - 960
+    - 1280
+    - 1600
+  avif: true
+  source_hash: 835ebea5b7ca425cf327de51373a176101bae54800309e0d6b28a2797b43f65e
 craft-closet:
   widths:
     - 640
