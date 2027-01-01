@@ -316,6 +316,14 @@ reflective-stickers-for-kids:
     - 1600
   avif: true
   source_hash: a6bca984da320602a8a38d75bd5a942c56dde6e03ca581010e7275488056ee25
+screen-time-only-on-weekends:
+  widths:
+    - 640
+    - 960
+    - 1280
+    - 1600
+  avif: true
+  source_hash: 79bf40a877ec5969aa564c23fdfdbabb976b33dbd88db41e58e3e351b94afe59
 shared-grocery-list:
   widths:
     - 640
