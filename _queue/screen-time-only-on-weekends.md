@@ -3,8 +3,8 @@ title: "We save our kids' screen time for weekends"
 description: "We limit our kids' screen time to weekends, starting Friday, and give them a gentle heads-up so they can find a stopping point before bedtime stories."
 date:
 image: /assets/images/posts/screen-time-only-on-weekends.webp
-image_alt: "A tablet on a beige linen couch in a warmly lit living room, with picture books on a wooden coffee table and a softly glowing TV on the wall."
-image_caption: "A tablet and TV in a cozy living room, with picture books ready for story time."
+image_alt: "Three kids seen from behind sitting together on a gray couch in an everyday living room, playing a colorful racing game on TV with game controllers."
+image_caption: "Kids playing a racing game together on the living room couch."
 tags: [kids, home]
 clusters: [household]
 ---

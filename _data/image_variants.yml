@@ -323,7 +323,7 @@ screen-time-only-on-weekends:
     - 1280
     - 1600
   avif: true
-  source_hash: 79bf40a877ec5969aa564c23fdfdbabb976b33dbd88db41e58e3e351b94afe59
+  source_hash: d63411b12e35862a47e1aa1b1d0aa6cdff6f1deaa90b43d171a7abe5fad929da
 shared-grocery-list:
   widths:
     - 640
