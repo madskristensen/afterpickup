@@ -316,6 +316,14 @@ reflective-stickers-for-kids:
     - 1600
   avif: true
   source_hash: a6bca984da320602a8a38d75bd5a942c56dde6e03ca581010e7275488056ee25
+santa-takes-old-toys:
+  widths:
+    - 640
+    - 960
+    - 1280
+    - 1600
+  avif: true
+  source_hash: f2c1b3c623ca9c8e39f80563e4bf952dc5e353015d62c4a5e1e61e0229c2cad7
 shared-grocery-list:
   widths:
     - 640
